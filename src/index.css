@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 215 85% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 20% 92%;
+    --secondary-foreground: 215 25% 15%;
+
+    --muted: 215 15% 95%;
+    --muted-foreground: 215 12% 45%;
+
+    --accent: 195 75% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 20% 88%;
+    --input: 215 20% 88%;
+    --ring: 215 85% 35%;
+
+    --radius: 0.5rem;
+
+    /* Custom portfolio tokens */
+    --hero-gradient-from: 215 85% 35%;
+    --hero-gradient-to: 195 75% 45%;
+    --section-bg: 0 0% 100%;
+    --section-alt-bg: 215 15% 98%;
+  }
+
+  .dark {
+    --background: 215 30% 12%;
+    --foreground: 210 15% 95%;
+
+    --card: 215 25% 15%;
+    --card-foreground: 210 15% 95%;
+
+    --popover: 215 25% 15%;
+    --popover-foreground: 210 15% 95%;
+
+    --primary: 195 75% 55%;
+    --primary-foreground: 215 30% 12%;
+
+    --secondary: 215 20% 20%;
+    --secondary-foreground: 210 15% 95%;
+
+    --muted: 215 20% 20%;
+    --muted-foreground: 215 12% 65%;
+
+    --accent: 195 75% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 210 15% 95%;
+
+    --border: 215 20% 25%;
+    --input: 215 20% 25%;
+    --ring: 195 75% 55%;
+
+    --hero-gradient-from: 215 85% 45%;
+    --hero-gradient-to: 195 75% 55%;
+    --section-bg: 215 25% 15%;
+    --section-alt-bg: 215 25% 18%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+}
